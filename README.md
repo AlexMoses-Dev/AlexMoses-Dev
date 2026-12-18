@@ -6,11 +6,14 @@ At Warwick I worked on graph representation learning, built software with resear
 
 ## Selected projects
 
-- **Motion capture in Blender** — I built a working pipeline that transfers movement from video to a rigged character. A local language model runs the tools and adjusts settings for each rig.
-- **SPAR** — I compared neural rendering methods to find out when a smaller sprite helps produce a larger one.
-- **Graph autoencoders** — I tested whether a model could represent a known group of graphs and whether it could discover the groups itself.
-- **Bacterial data explorer** — I built a Python application that lets researchers explore bacterial data without editing plotting scripts.
-- **Character sheet PDFs** — A small personal web project for working with tabletop role-playing character sheets.
+Portfolio status** — I’m publishing the project write-ups first. The source code isn’t online yet. I’m preparing code, setup instructions and examples for release in stages.
+
+- **[SPAR](https://github.com/AlexMoses-Dev/Spar-Sprite-Rendering)** — I compared neural rendering methods to find out when a smaller sprite helps produce a larger one.
+- **[GraphWeave](https://github.com/AlexMoses-Dev/GraphWeave)** — I tested whether a model could represent a known group of graphs and whether it could discover the groups itself.
+- **[RigPilot](https://github.com/AlexMoses-Dev/RigPilot)** — I use a local language model to coordinate motion transfer between skeletons, with a human check of the bone mapping.
+- **[CultureScope](https://github.com/AlexMoses-Dev/CultureScope)** — I built a Python application that lets researchers explore bacterial data without editing plotting scripts.
+- **[Adventurer’s Printshop](https://github.com/AlexMoses-Dev/adventurer-printshot)** — I built a browser app that turns reusable campaign data into printable character sheets, cards and a party overview.
+
 
 ## Teaching and collaboration
 
